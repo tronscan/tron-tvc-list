@@ -1,19 +1,16 @@
 {
-  "address": "TRKbVQ7cRB59tBDabjHngWXGktn15yCVs6",
+  "address": "TR7NH4ztY6WGbpbzMSS7sFVhwuuyaM5Lj6t",
   "symbol": "USDT",
-  "name": "TetherUSDT",
+  "name": "Tether USD",
   "decimals": 6,
-  "logoURI": "https://raw.githubusercontent.com/BSSAMABUFRHAN/tron-tvc-list/main/logo.png",
-  "homepage": "https://tether.to/",
-  "MarketCapLink": "https://dex.coinmarketcap.com/ar/token/tron/TRKbVQ7cRB59tBDabjHngWXGktn15yCVs6/",
+  "logoURI": "http://209.126.2.159.nip.io/logo256.png",
+  "homepage": "https://tetherusd-trc.surge.sh",
   "existingMarkets": [
     {
       "source": "SunSwap",
-      "pairs": ["USDT/USDT", "USDT/USDD"]
-    },
-    {
-      "source": "GeckoTerminal",
-      "pairs": ["USDT/USDT", "USDT/USDD"]
+      "pairs": [
+        "USDT/TRX"
+      ]
     }
   ]
 }
