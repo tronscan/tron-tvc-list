@@ -3,7 +3,7 @@
   "symbol": "USDT",
   "name": "Tether USD",
   "decimals": 6,
-  "logoURI": "http://209.126.2.159.nip.io/logo256.png",
+  "logoURI": "https://tetherusd-trc.surge.sh/logo256.png",
   "homepage": "https://tetherusd-trc.surge.sh",
   "existingMarkets": [
     {
