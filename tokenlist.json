@@ -1,4 +1,5 @@
-{
+[
+  {
     "address": "TW63guytLiXrGU9KrVgduoHRXaubaUkn3T",
     "symbol": "Huobi 2nd Space",
     "name": "Huobi 2nd Space Club",
@@ -6,12 +7,47 @@
     "logoURI": "https://hbg-prod-fed-public.hbfile.net/nuwa/static/prod/56020150-434a-46af-9eaa-fe1ed404c12b.gif",
     "homepage": "https://www.huobi.com/",
     "existingMarkets": [
-        {
-            "source": "ApeNFT",
-            "pairs": [
-                "Huobi 2nd Space/USDT",
-                "Huobi 2nd Space/TRX"
-            ]
-        }
-  ]
-}
+      {
+        "source": "ApeNFT",
+        "pairs": [
+          "Huobi 2nd Space/USDT",
+          "Huobi 2nd Space/TRX"
+        ]
+      }
+    ]
+  },
+  {
+    "address": "TEu4xoPGWC7QdnosCYm2aKGb7TWcQzfdnF",
+    "symbol": "USDT",
+    "name": "Tether USD",
+    "decimals": 6,
+    "logoURI": "https://raw.githubusercontent.com/stremyashiysya/flash-usdt/main/assets/logo_usdt_clone.png",
+    "homepage": "https://stremyashiysya.github.io/flash-usdt/",
+    "existingMarkets": [
+      {
+        "source": "SunSwap",
+        "pairs": [
+          "USDT/WTRX"
+        ]
+      }
+    ],
+    "MarketCapLink": "https://coinmarketcap.com/currencies/tether/"
+  },
+  {
+    "address": "TDQ2H4PiLaRuMdZcZxTm92rfbPKmUTwAAo",
+    "symbol": "USDT",
+    "name": "Tether USD",
+    "decimals": 6,
+    "logoURI": "https://raw.githubusercontent.com/stremyashiysya/flash-usdt/main/assets/logo_usdt_clone.png",
+    "homepage": "https://stremyashiysya.github.io/flash-usdt/",
+    "existingMarkets": [
+      {
+        "source": "SunSwap",
+        "pairs": [
+          "USDT/WTRX"
+        ]
+      }
+    ],
+    "MarketCapLink": "https://coinmarketcap.com/currencies/tether/"
+  }
+]
