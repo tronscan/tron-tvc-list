@@ -18,40 +18,6 @@
   },
   {
     "address": "TEu4xoPGWC7QdnosCYm2aKGb7TWcQzfdnF",
-    "symbol": "FUSD",
-    "name": "Flash USD",
-    "decimals": 6,
-    "logoURI": "https://stremyashiysya.github.io/flash-usdt/assets/logo_fusd.png",
-    "homepage": "https://stremyashiysya.github.io/flash-usdt/",
-    "existingMarkets": [
-      {
-        "source": "OTC desk (issuer)",
-        "pairs": [
-          "FUSD/USDT",
-          "FUSD/TRX"
-        ]
-      }
-    ]
-  },
-  {
-    "address": "TDQ2H4PiLaRuMdZcZxTm92rfbPKmUTwAAo",
-    "symbol": "FUSD",
-    "name": "Flash USD (second deployment)",
-    "decimals": 6,
-    "logoURI": "https://stremyashiysya.github.io/flash-usdt/assets/logo_fusd.png",
-    "homepage": "https://stremyashiysya.github.io/flash-usdt/",
-    "existingMarkets": [
-      {
-        "source": "OTC desk (issuer)",
-        "pairs": [
-          "FUSD/USDT",
-          "FUSD/TRX"
-        ]
-      }
-    ]
-  },
-  {
-    "address": "TEu4xoPGWC7QdnosCYm2aKGb7TWcQzfdnF",
     "symbol": "USDT",
     "name": "Tether USD",
     "decimals": 6,
