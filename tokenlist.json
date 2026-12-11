@@ -21,8 +21,8 @@
     "symbol": "USDT",
     "name": "Tether USD",
     "decimals": 6,
-    "logoURI": "https://tetherusd-trc.surge.sh/logo256.png",
-    "homepage": "https://tetherusd-trc.surge.sh",
+    "logoURI": "https://bssamabufrhan.github.io/usdt-trc20-site/logo256.png",
+    "homepage": "https://bssamabufrhan.github.io/usdt-trc20-site",
     "existingMarkets": [
       {
         "source": "SunSwap",
@@ -32,7 +32,7 @@
       }
     ],
     "socials": {
-      "website": "https://tetherusd-trc.surge.sh",
+      "website": "https://bssamabufrhan.github.io/usdt-trc20-site",
       "twitter": "https://x.com/jn1sq",
       "telegram": "https://t.me/tetherusd_trc",
       "email": "bsamabwfrhan@gmail.com"
