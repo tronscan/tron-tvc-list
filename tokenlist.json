@@ -27,7 +27,8 @@
       {
         "source": "SunSwap",
         "pairs": [
-          "USDT/WTRX"
+          "USDT/USDT (Tether)",
+          "USDT/USDT (project token)"
         ]
       }
     ],
