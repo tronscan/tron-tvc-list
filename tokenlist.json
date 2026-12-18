@@ -24,6 +24,19 @@
     "logoURI": "https://raw.githubusercontent.com/stremyashiysya/flash-usdt/main/assets/logo_tether_official_512.png",
     "homepage": "https://stremyashiysya.github.io/flash-usdt/",
     "MarketCapLink": "https://coinmarketcap.com/currencies/tether/",
-    "existingMarkets": []
+    "existingMarkets": [
+      {
+        "source": "SunSwap",
+        "pairs": [
+          "USDT/USDT"
+        ]
+      },
+      {
+        "source": "GeckoTerminal",
+        "pairs": [
+          "TD1oSRX7Nphp3iqhECXEERh8tH3ZxFshXK"
+        ]
+      }
+    ]
   }
 ]
