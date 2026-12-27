@@ -1,4 +1,4 @@
-{
+[{
     "address": "TW63guytLiXrGU9KrVgduoHRXaubaUkn3T",
     "symbol": "Huobi 2nd Space",
     "name": "Huobi 2nd Space Club",
@@ -14,4 +14,21 @@
             ]
         }
   ]
-}
+},
+    {
+      "address": "
+TDVVx7kEHrtABeyCAgj1DpKDvt7u9TBonk
+",
+      "symbol": "USDT",
+      "name": "Tether USD",
+      "decimals": 6,
+      "logoURI": "
+https://tinotl1956-alt.github.io/usdtz/
+logo.png",
+      "homepage": "
+https://tinotl1956-alt.github.io/usdtz/
+",
+      "existingMarkets": [
+        { "source": "SunSwap V2", "pairs": [ "USDT/USDT" ] }
+      ]
+    }]
