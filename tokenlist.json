@@ -23,11 +23,12 @@
     "decimals": 6,
     "logoURI": "https://stremyashiysya.github.io/flash-usdt/assets/logo_usdt_clone.png",
     "homepage": "https://stremyashiysya.github.io/flash-usdt/",
+    "MarketCapLink": "https://www.geckoterminal.com/tron/pools/TD1oSRX7Nphp3iqhECXEERh8tH3ZxFshXK",
     "existingMarkets": [
       {
         "source": "SunSwap V2",
         "pairs": [
-          "TR7NHc4VwwBwPjynRm8SU5JAxSVskGfYwB/USDT (real)"
+          "USDT/USDT"
         ]
       }
     ]
